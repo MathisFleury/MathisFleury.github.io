@@ -263,7 +263,7 @@ strong, b, h1, h2, h3, h4, h5, h6,
 .greedy-nav .masthead__menu-item--lg a { font-weight: bold !important; }
 
 /* Round avatar even though the photo is portrait */
-.author__avatar img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; border-radius: 50%; }
+.author__avatar img { aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
 
 /* Sidebar links: vertical icon + label list */
 .author__urls li { font-size: 0.8em; }
