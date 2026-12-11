@@ -1,16 +1,5 @@
 /* Custom overrides to apply SCSS changes without rebuild */
 
-/* Make dark mode toggle positioned below navigation */
-.dark-mode-toggle { 
-    top: 110px !important; 
-}
-
-@media (max-width: 768px) {
-    .dark-mode-toggle {
-        top: 90px !important;
-    }
-}
-
 /* Make news window longer */
 .author-news__list { 
     max-height: 400px !important; 
