@@ -270,3 +270,9 @@ strong, b, h1, h2, h3, h4, h5, h6,
 }
 .pub a, .cv-entry a { text-decoration: none; }
 .pub a:hover code, .cv-entry a:hover code { color: maroon; border-color: maroon; }
+
+/* Homepage tools list: thumbnail left, text right */
+.tools { list-style: none; padding: 0; margin-left: 0; }
+.tools li { display: flex; align-items: center; gap: 1em; margin-bottom: 1em; }
+.tools img { flex: none; width: 90px; height: 64px; object-fit: contain; }
+.tools strong a { font-weight: bold !important; }
